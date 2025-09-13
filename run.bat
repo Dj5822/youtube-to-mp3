@@ -1,1 +1,4 @@
-.\yt-dlp -f bestaudio -x --audio-format mp3 --audio-quality 0 -P C:\Users\Dj582\Downloads https://www.youtube.com/watch?v=qQE1yJAoSYY&list=PLPvqD5vZ1-O8QA2woEomiaFzwkry933ZO&index=11
+.\yt-dlp -f bestaudio -x --audio-format mp3 --audio-quality 0 ^
+--embed-metadata --add-metadata --embed-thumbnail ^
+-P C:\Users\Dj582\Downloads ^
+https://www.youtube.com/watch?v=qm1VHqb5jjM
