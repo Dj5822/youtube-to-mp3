@@ -1,4 +1,3 @@
-.\yt-dlp -f bestaudio -x --audio-format mp3 --audio-quality 0 ^
---embed-metadata --add-metadata --embed-thumbnail ^
--P C:\Users\Dj582\Downloads ^
+.\yt-dlp -P C:\Users\Dj582\Downloads ^
+--config-location ./ ^
 https://www.youtube.com/watch?v=qm1VHqb5jjM
