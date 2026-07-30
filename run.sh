@@ -1,1 +1,5 @@
-yt-dlp -P /home/dylan/Downloads --config-location ./ https://www.youtube.com/watch?v=P_oxx3_VpIY
+if [[ -z $1 ]]; then
+  echo "The video URL must be provided as input."
+fi
+
+yt-dlp -P /home/dylan/Downloads --config-location ./ $1
