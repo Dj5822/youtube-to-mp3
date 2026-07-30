@@ -10,6 +10,6 @@ it needs to be added to the `PATH`.
 Run the script like so:
 `bash run.sh <VIDEO_URL>`
 
-If you are using windows, do `run.bat` instead. Modify the script to video URL you want to target.
+If you are using windows, run `run.bat` instead.
 
 Replace `<VIDEO_URL>` with the Youtube video which you want to convert into mp3.
